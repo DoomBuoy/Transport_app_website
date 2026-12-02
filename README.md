@@ -142,7 +142,7 @@ Download APK
 
 👨‍💻 Developer
 
-Agam Singh Saini Student at University of Technology Sydney (UTS)
+Agam Singh Saini, solo developer of Sydly and student at the University of Technology Sydney (UTS)
 
 I am a passionate developer and data enthusiast open to opportunities in Data Science and Software Engineering.
 
